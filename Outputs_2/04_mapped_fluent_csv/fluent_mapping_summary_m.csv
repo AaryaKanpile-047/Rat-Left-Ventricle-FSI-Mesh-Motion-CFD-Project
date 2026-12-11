@@ -1,0 +1,2 @@
+NumberOfFluentNodes,NumberOfSourceNodes,KNeighbors,InverseDistancePower,CoordinateUnit,MinimumNearestDistance_m,MeanNearestDistance_m,MedianNearestDistance_m,MaximumNearestDistance_m
+1301,2562,4,2,m,0.000166436833551436,0.0202743847920532,0.0211424787723782,0.0415931246243399
